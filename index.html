@@ -17,7 +17,7 @@
 
   <header>
     <h1>Privacy Policy: Darts Scoreboard: Play Online</h1>
-    <p class="meta">Effective date: December 1, 2026</p>
+    <p class="meta">Effective date: December 2, 2026</p>
   </header>
 
   <main id="content">
@@ -69,7 +69,7 @@
 
     <section id="we-collect" aria-labelledby="h-collect">
       <h2 id="h-collect">3. Data we collect</h2>
-      <p>The app has no account or sign in, no analytics or crash reporting tools of our own, and does not use Firebase. The only data that reaches a server we run is the match data of an online match, described in <a href="#online">section 4</a>. Local matches never leave your device.</p>
+      <p>The app has no account or sign in, no analytics SDK or crash reporting tools, and does not use Firebase. The only data that reaches a server we run is the match data of an online match, plus the short usage log lines of our server, both described in <a href="#online">section 4</a>. Local matches never leave your device.</p>
       <p>Ads in the app are provided by Google, which collects some data directly through its software development kit (SDK). That is explained in <a href="#ads">section 6</a>.</p>
       <p>If you email us, we will receive your email address and whatever you choose to write. We use it only to reply and keep it only as long as needed for that purpose.</p>
     </section>
@@ -85,6 +85,7 @@
         <li>A random seat key that the server gives each player for the match, so it can tell the players apart and let a phone reconnect. It is not your advertising ID and is not linked to any account.</li>
         <li>Like any internet service, Cloudflare sees your device's IP address when the app connects. We use it only for short term limits that stop abuse (for example too many new rooms from one address), and we don't store it with the match.</li>
       </ul>
+      <p><strong>Usage logs.</strong> To keep online play working and to count how often it is used, the server writes a short log line when a room is created, a player joins or rejoins, or an invite link is opened. A line holds the game, the room code, the type of event, the app version, the country and the name of the network the connection came from (for example a mobile carrier). It does not hold your IP address, your nickname or anything played in the game. Cloudflare keeps these lines for at most 7 days and then deletes them.</p>
       <h3>Who can see a match</h3>
       <p>Anyone with the room code can join the room or watch it. The app also lets you share a link to a read only page that shows the live score. Share the code and the link only with people you want to see the match.</p>
       <h3>How long it is kept</h3>
@@ -171,7 +172,7 @@
     <section id="retention" aria-labelledby="h-retention">
       <h2 id="h-retention">12. Data retention and deletion</h2>
       <ul>
-        <li><strong>Our match server:</strong> an online room is deleted automatically at most 24 hours after its last activity. If you want a room deleted sooner, email us the room code.</li>
+        <li><strong>Our match server:</strong> an online room is deleted automatically at most 24 hours after its last activity. If you want a room deleted sooner, email us the room code. Usage log lines (no IP address or nickname) are deleted after at most 7 days.</li>
         <li><strong>On your device:</strong> app data stays until you clear the app's data in Android settings or uninstall the app.</li>
         <li><strong>Google:</strong> data collected by Google's ad SDK and Google Play is retained according to Google's policies. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/retention">How Google retains data</a>.</li>
       </ul>
@@ -219,7 +220,7 @@
   </main>
 
   <footer>
-    <p>Darts Scoreboard: Play Online: Privacy Policy · Effective date: December 1, 2026</p>
+    <p>Darts Scoreboard: Play Online: Privacy Policy · Effective date: December 2, 2026</p>
   </footer>
 </body>
 </html>
